@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MY GLOBAL FUNDING</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 1px solid #b99745;
+    background: #101010;
+}
+
+.logo {
+    color: #d8b45a;
+    font-size: 29px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #bbb;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #292929;
+}
+
+nav a {
+    color: #d8b45a;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 13px;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(140deg, #17130a, #080808 65%);
+}
+
+.hero h1 {
+    color: #e3c16b;
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #ccc;
+    max-width: 600px;
+    margin: auto;
+}
+
+.gold-button {
+    display: inline-block;
+    background: linear-gradient(90deg, #b58a35, #f0d68a);
+    color: #111;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+.gold-button:hover {
+    opacity: .85;
+}
+
+.section {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 20px;
+}
+
+.section h2 {
+    color: #d8b45a;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.section p {
+    color: #ccc;
+    text-align: center;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #151515;
+    border: 1px solid #554421;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #d8b45a;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.form-box {
+    background: #121212;
+    border: 1px solid #a78640;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 600px;
+    margin: 35px auto;
+}
+
+.progress {
+    height: 6px;
+    background: #333;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.progress-bar {
+    height: 6px;
+    width: 33.33%;
+    background: #d8b45a;
+    border-radius: 10px;
+    transition: width .3s;
+}
+
+.step {
+    display: none;
+}
+
+.step.active {
+    display: block;
+}
+
+label {
+    display: block;
+    color: #e3c16b;
+    margin: 15px 0 6px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    background: #080808;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 1px solid #d8b45a;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.form-buttons button {
+    flex: 1;
+}
+
+.back-button {
+    background: #333;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+}
+
+.notice {
+    background: #211b0e;
+    border-left: 3px solid #d8b45a;
+    padding: 13px;
+    color: #ddd;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.success {
+    display: none;
+    text-align: center;
+    padding: 25px;
+}
+
+.success h2 {
+    color: #d8b45a;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    border-top: 1px solid #554421;
+    color: #888;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .form-box {
+        padding: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MY GLOBAL FUNDING</div>
+    <p>Opportunities • Empowerment • Global Access</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#benefits">Programme</a>
+    <a href="#apply">Apply</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>A Brighter Financial Future</h1>
+
+    <p>
+        Welcome to MY GLOBAL FUNDING.
+        Explore our programme information, review eligibility
+        requirements and begin your application.
+    </p>
+
+    <a href="#apply" class="gold-button">START APPLICATION</a>
+</section>
+
+<section class="section" id="about">
+    <h2>About MY GLOBAL FUNDING</h2>
+
+    <p>
+        Our platform is designed to provide information about
+        funding opportunities and make the application process
+        accessible to people around the world.
+    </p>
+</section>
+
+<section class="section" id="benefits">
+    <h2>Our Programme</h2>
+
+    <div class="features">
+
+        <div class="card">
+            <h3>Global Access</h3>
+            <p>
+                Applicants can select their country and
+                view its local currency.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Simple Application</h3>
+            <p>
+                A straightforward application process
+                designed for mobile and desktop users.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Payment Preferences</h3>
+            <p>
+                Applicants can indicate their preferred
+                payout method.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="apply">
+
+    <h2>Application Form</h2>
+
+    <p>Complete the steps below to prepare your application.</p>
+
+    <div class="form-box">
+
+        <div id="applicationForm">
+
+            <div class="progress">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <!-- STEP 1 -->
+
+            <div class="step active">
+
+                <h3 style="color:#d8b45a">Personal Information</h3>
+
+                <label>Full Name</label>
+                <input type="text" id="fullName"
+                       placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email address" required>
+
+                <label>Country</label>
+                <select id="country" required>
+                    <option value="">Select your country</option>
+                </select>
+
+                <label>Local Currency</label>
+                <input type="text" id="currency"
+                       placeholder="Automatically displayed"
+                       readonly>
+
+                <label>City</label>
+                <input type="text" id="city"
+                       placeholder="Enter your city" required>
+
+            </div>
+
+            <!-- STEP 2 -->
+
+            <div class="step">
+
+                <h3 style="color:#d8b45a">Payout Preference</h3>
+
+                <label>Preferred Payout Method</label>
+
+                <select id="payout" required>
+                    <option value="">Select payout method</option>
+                    <option value="Bank Transfer">Bank Transfer</option>
+                    <option value="Bitcoin">Bitcoin</option>
+                </select>
+
+                <div class="notice">
+                    This selection records your preference only.
+                    Do not enter bank account numbers, passwords,
+                    private keys or Bitcoin recovery phrases here.
+                </div>
+
+            </div>
+
+            <!-- STEP 3 -->
+
+            <div class="step">
+
+                <h3 style="color:#d8b45a">Review and Confirm</h3>
+
+                <p style="text-align:left;margin-top:15px">
+                    Please confirm that:
+                </p>
+
+                <label style="color:#fff">
+                    <input type="checkbox" id="age"
+                           style="width:auto">
+                    I confirm that I meet the programme's published
+                    minimum age requirement.
+                </label>
+
+                <label style="color:#fff">
+                    <input type="checkbox" id="accuracy"
+                           style="width:auto">
+                    I confirm that the information I provided is accurate.
+                </label>
+
+                <div class="notice">
+                    Submitting this demonstration form does not
+                    guarantee funding or confirm that an application
+                    has been received by an administrator.
+                </div>
+
+            </div>
+
+            <div class="form-buttons">
+
+                <button class="back-button"
+                        id="backButton"
+                        type="button"
+                        onclick="changeStep(-1)"
+                        style="display:none">
+                    BACK
+                </button>
+
+                <button class="gold-button"
+                        id="nextButton"
+                        type="button"
+                        onclick="changeStep(1)"
+                        style="margin-top:0">
+                    CONTINUE
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="success" id="success">
+
+            <h2>Application Prepared!</h2>
+
+            <p>
+                Your application information has been prepared
+                on this device.
+            </p>
+
+            <p style="margin-top:15px">
+                This website does not yet have a secure application
+                submission service. Your information has not been
+                sent to an administrator.
+            </p>
+
+            <button class="gold-button"
+                    onclick="downloadApplication()">
+                DOWNLOAD APPLICATION SUMMARY
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 MY GLOBAL FUNDING</p>
+    <p>Programme details and eligibility should be verified
+       before applications are accepted.</p>
+</footer>
+
+<script>
+
+const countries = [
+["Nigeria","NGN"],
+["Ghana","GHS"],
+["Kenya","KES"],
+["South Africa","ZAR"],
+["United States","USD"],
+["United Kingdom","GBP"],
+["Canada","CAD"],
+["Australia","AUD"],
+["India","INR"],
+["Pakistan","PKR"],
+["Bangladesh","BDT"],
+["Philippines","PHP"],
+["Germany","EUR"],
+["France","EUR"],
+["Italy","EUR"],
+["Spain","EUR"],
+["Netherlands","EUR"],
+["Ireland","EUR"],
+["Brazil","BRL"],
+["Mexico","MXN"],
+["Japan","JPY"],
+["China","CNY"],
+["Saudi Arabia","SAR"],
+["United Arab Emirates","AED"],
+["Uganda","UGX"],
+["Tanzania","TZS"],
+["Rwanda","RWF"],
+["Ethiopia","ETB"],
+["Egypt","EGP"],
+["Morocco","MAD"],
+["Indonesia","IDR"],
+["Malaysia","MYR"],
+["Singapore","SGD"],
+["New Zealand","NZD"],
+["Switzerland","CHF"],
+["Sweden","SEK"],
+["Norway","NOK"],
+["Denmark","DKK"],
+["Turkey","TRY"],
+["Ukraine","UAH"],
+["Jamaica","JMD"],
+["Argentina","ARS"],
+["Chile","CLP"],
+["Colombia","COP"],
+["Peru","PEN"]
+];
+
+const countrySelect = document.getElementById("country");
+
+countries.sort((a,b) => a[0].localeCompare(b[0]));
+
+countries.forEach(item => {
+    const option = document.createElement("option");
+    option.value = item[0];
+    option.textContent = item[0];
+    option.dataset.currency = item[1];
+    countrySelect.appendChild(option);
+});
+
+countrySelect.addEventListener("change", function() {
+    const selected = this.options[this.selectedIndex];
+    document.getElementById("currency").value =
+        selected.dataset.currency || "";
+});
+
+let currentStep = 0;
+
+const steps = document.querySelectorAll(".step");
+
+function changeStep(direction) {
+
+    if (direction === 1 && !validateStep()) {
+        return;
+    }
+
+    currentStep += direction;
+
+    if (currentStep >= steps.length) {
+        submitApplication();
+        return;
+    }
+
+    steps.forEach((step,index) => {
+        step.classList.toggle("active",index === currentStep);
+    });
+
+    document.getElementById("progressBar").style.width =
+        ((currentStep + 1) / steps.length * 100) + "%";
+
+    document.getElementById("backButton").style.display =
+        currentStep === 0 ? "none" : "block";
+
+    document.getElementById("nextButton").textContent =
+        currentStep === steps.length - 1
+        ? "PREPARE APPLICATION"
+        : "CONTINUE";
+}
+
+function validateStep() {
+
+    if (currentStep === 0) {
+
+        const name = document.getElementById("fullName").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const country = document.getElementById("country").value;
+        const city = document.getElementById("city").value.trim();
+
+        if (!name || !email || !country || !city) {
+            alert("Please complete all personal information fields.");
+            return false;
+        }
+
+        if (!document.getElementById("email").checkValidity()) {
+            alert("Please enter a valid email address.");
+            return false;
+        }
+    }
+
+    if (currentStep === 1) {
+
+        if (!document.getElementById("payout").value) {
+            alert("Please select a payout preference.");
+            return false;
+        }
+    }
+
+    if (currentStep === 2) {
+
+        if (!document.getElementById("age").checked ||
+            !document.getElementById("accuracy").checked) {
+
+            alert("Please confirm both statements.");
+            return false;
+        }
+    }
+
+    return true;
+}
+
+let applicationData = {};
+
+function submitApplication() {
+
+    applicationData = {
+        fullName: document.getElementById("fullName").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        country: document.getElementById("country").value,
+        currency: document.getElementById("currency").value,
+        city: document.getElementById("city").value.trim(),
+        payout: document.getElementById("payout").value,
+        datePrepared: new Date().toISOString()
+    };
+
+    document.getElementById("applicationForm").style.display = "none";
+    document.getElementById("success").style.display = "block";
+
+}
+
+function downloadApplication() {
+
+    const file = new Blob(
+        [JSON.stringify(applicationData,null,2)],
+        {type:"application/json"}
+    );
+
+    const url = URL.createObjectURL(file);
+
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "my-global-funding-application.json";
+
+    link.click();
+
+    URL.revokeObjectURL(url);
+}
+
+</script>
+
+</body>
+</html>
